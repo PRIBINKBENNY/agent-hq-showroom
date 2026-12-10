@@ -1,0 +1,583 @@
+{
+  "artifact_title": "Everwake Studio",
+  "seo": {
+    "title": "AI Enquiry Assistant for UK Letting Agents | Everwake",
+    "meta_description": "AI that answers tenant and landlord enquiries for UK letting agents. You approve every reply, your data stays on your systems. From £450 installed.",
+    "og_title": "Everwake, the studio that never sleeps",
+    "og_description": "AI assistants and automation that cut admin for UK letting agents and small businesses. Your data stays on your systems, and nothing is sent without your approval.",
+    "primary_keywords": [
+      "AI assistant for letting agents",
+      "letting agent enquiries"
+    ],
+    "secondary_keywords": [
+      "AI automation for small businesses UK",
+      "AI agents London",
+      "ML engineer London"
+    ]
+  },
+  "nav": {
+    "brief_button": "The brief",
+    "primary_button": "Talk to reception"
+  },
+  "steps": [
+    "Overview",
+    "About",
+    "Services and pricing",
+    "Robotics",
+    "Data and support",
+    "Reception"
+  ],
+  "hero": {
+    "eyebrow": "AI for UK letting agents and small businesses · London",
+    "h1": "Every enquiry answered. *Less admin.*",
+    "paragraph": "Everwake builds AI assistants that take repetitive email and admin off your team. They sort each enquiry, flag the urgent ones and draft the reply. Your staff approve each reply before it goes, and your data stays on your own systems.",
+    "product_line": "For letting agents: the Enquiry Assistant, from £450 installed, one-off. Automations and websites get a fixed price after a 20-minute call.",
+    "cta_primary": "Talk to reception",
+    "cta_primary_prefill": "",
+    "cta_secondary": "See services and pricing",
+    "stat_labels": [
+      "from, installed",
+      "to approve a reply",
+      "emails sent without you"
+    ]
+  },
+  "stats": [
+    [
+      "£450",
+      "from, installed"
+    ],
+    [
+      "1 tap",
+      "to approve a reply"
+    ],
+    [
+      "0",
+      "emails sent without you"
+    ]
+  ],
+  "cards": [
+    {
+      "id": "hq",
+      "eyebrow": "About Everwake",
+      "h2": "Built by an AI engineer. *Run with care.*",
+      "paragraph": "Everwake is the London studio of Pribin K Benny, an ML/AI engineer with an MSc in AI and Robotics from the University of Hertfordshire. He has built machine learning and robotics systems since 2022.",
+      "items": [
+        {
+          "label": "Engineering background.",
+          "text": "Three engineering internships in robotics, embedded machine learning and aerospace research, and an MSc dissertation on spotting neurological disorders from walking video.",
+          "badge": "",
+          "link": {
+            "text": "",
+            "url": ""
+          }
+        },
+        {
+          "label": "Recognised work.",
+          "text": "Named a Young Indian Achiever 2025 at the British Parliament for contributions to AI research, with Google certifications in machine learning, generative AI and responsible AI.",
+          "badge": "",
+          "link": {
+            "text": "",
+            "url": ""
+          }
+        },
+        {
+          "label": "One accountable person.",
+          "text": "You deal with the engineer who builds your system, from the first call to support. 59 AI agents do the groundwork, and he approves everything they send.",
+          "badge": "",
+          "link": {
+            "text": "",
+            "url": ""
+          }
+        }
+      ],
+      "timeline": [],
+      "cta": "",
+      "cta_prefill": "",
+      "extra_line": "",
+      "extra_cta": "",
+      "extra_prefill": ""
+    },
+    {
+      "id": "studio",
+      "eyebrow": "Services and pricing",
+      "h2": "Less time on email. *More time with clients.*",
+      "paragraph": "For UK letting agents first, and for any small business that answers the same enquiries every day, such as clinics and recruiters.",
+      "items": [
+        {
+          "label": "Enquiry Assistant for letting agents.",
+          "text": "Faster replies, no urgent repair buried in the inbox, viewings straight into your calendar. It drafts each reply in your tone and you approve it in a tap.",
+          "badge": "from £450 installed, one-off",
+          "link": {
+            "text": "",
+            "url": ""
+          }
+        },
+        {
+          "label": "Agents and automations.",
+          "text": "Lead follow-up, document drafting and reporting done for you, with an approval step your staff control.",
+          "badge": "fixed price after a 20-minute call",
+          "link": {
+            "text": "",
+            "url": ""
+          }
+        },
+        {
+          "label": "Websites and dashboards.",
+          "text": "Fast and cheap to host, delivered in days. This site is one.",
+          "badge": "fixed price after a 20-minute call",
+          "link": {
+            "text": "",
+            "url": ""
+          }
+        }
+      ],
+      "timeline": [],
+      "cta": "Request a fixed-price proposal",
+      "cta_prefill": "I'd like a proposal for my business.",
+      "extra_line": "",
+      "extra_cta": "",
+      "extra_prefill": ""
+    },
+    {
+      "id": "robotics",
+      "eyebrow": "Robotics Lab",
+      "h2": "Software first. *Hardware when it earns it.*",
+      "paragraph": "Perception, navigation and control for low-cost robots, tried in simulation first.",
+      "items": [
+        {
+          "label": "Software for a robot dog,",
+          "text": "with evolved gaits and a fault doctor that correctly diagnosed 48 of 48 simulated faults.",
+          "badge": "",
+          "link": {
+            "text": "Try the simulator",
+            "url": "https://pribinkbenny.github.io/05-quadruped/sim/"
+          }
+        },
+        {
+          "label": "Navigation,",
+          "text": "with SLAM, path planning and sensor fusion. In simulation, SLAM keeps position error to 2.6\u00a0cm on average.",
+          "badge": "",
+          "link": {
+            "text": "See the SLAM code",
+            "url": "https://github.com/PRIBINKBENNY/08-slam"
+          }
+        },
+        {
+          "label": "A 17-DOF humanoid,",
+          "text": "designed in-house, with the CAD in public. A 7-DOF arm benchmark is under way, with no results yet.",
+          "badge": "",
+          "link": {
+            "text": "See the repository",
+            "url": "https://github.com/PRIBINKBENNY/17-DOF-Robot"
+          }
+        }
+      ],
+      "timeline": [],
+      "cta": "Discuss a collaboration",
+      "cta_prefill": "I'm interested in a robotics collaboration.",
+      "extra_line": "",
+      "extra_cta": "",
+      "extra_prefill": ""
+    },
+    {
+      "id": "how",
+      "eyebrow": "Data, security and support",
+      "h2": "Your data stays *on your systems.*",
+      "paragraph": "",
+      "items": [
+        {
+          "label": "Your data stays with you.",
+          "text": "Installed on your own computer or server, with your own mailbox. No connection back to Everwake, so we do not hold your tenants' emails.",
+          "badge": "",
+          "link": {
+            "text": "",
+            "url": ""
+          }
+        },
+        {
+          "label": "Nothing goes out without a person.",
+          "text": "The AI only drafts. Sending needs a tap from your staff, so a trick email can at worst produce a draft you reject.",
+          "badge": "",
+          "link": {
+            "text": "",
+            "url": ""
+          }
+        },
+        {
+          "label": "It keeps working.",
+          "text": "If the AI service is down, it drafts from your templates. Every enquiry is logged with its approval.",
+          "badge": "",
+          "link": {
+            "text": "",
+            "url": ""
+          }
+        },
+        {
+          "label": "Support from the person who built it.",
+          "text": "By email, usually within one working day, on terms set out in your proposal.",
+          "badge": "",
+          "link": {
+            "text": "",
+            "url": ""
+          }
+        }
+      ],
+      "timeline": [],
+      "cta": "",
+      "cta_prefill": "",
+      "extra_line": "",
+      "extra_cta": "",
+      "extra_prefill": ""
+    },
+    {
+      "id": "reception",
+      "eyebrow": "Reception",
+      "h2": "Tell us what takes *your time.*",
+      "paragraph": "Reception answers questions about services, prices, data and support, and passes your details to Pribin, who usually replies within one working day.",
+      "items": [],
+      "timeline": [],
+      "cta": "Talk to reception",
+      "cta_prefill": "",
+      "extra_line": "Hiring an ML/AI engineer? Pribin is open to roles in London or remote.",
+      "extra_cta": "Ask about hiring",
+      "extra_prefill": "I'm hiring an ML/AI engineer and would like to talk to Pribin."
+    }
+  ],
+  "gallery": {
+    "badge_desktop": "Product demo",
+    "badge_phone": "On the phone",
+    "caption_desktop": "Enquiry Assistant demo with a fictional agency and sample emails. Urgent repairs are flagged, and each drafted reply waits for approval. In the demo, sending is switched off and replies come from templates.",
+    "caption_phone": "The same demo on a phone: approve or reject each draft wherever you are.",
+    "alt_desktop": "Enquiry Assistant dashboard showing sorted letting enquiries, an urgent maintenance request and a drafted reply waiting for approval",
+    "alt_phone": "Enquiry Assistant on a phone, with enquiries waiting for approval"
+  },
+  "brief": {
+    "kicker": "The brief",
+    "h2": "Everything above, *in plain words.*",
+    "intro": "Everwake builds AI assistants and automations that cut repetitive email and admin for UK letting agents and other small businesses. The first product, the Enquiry Assistant, drafts a reply to every tenant and landlord enquiry, and your staff approve each one. It runs on your own systems and costs from £450 installed, one-off.",
+    "sections": [
+      {
+        "id": "services",
+        "h3": "What Everwake does, and for whom",
+        "paragraphs": [
+          "Letting agents lose time to the same emails every day: viewing requests, repairs, rent questions and applications. A slow reply can cost a viewing, and an urgent repair can sit unseen in a busy inbox.",
+          "The Enquiry Assistant sorts each tenant or landlord enquiry, flags urgent ones such as no heating, leaks or lock-outs, drafts a reply in your tone with the property details filled in, and creates a calendar entry for viewings. Your staff approve each reply in one tap, so replies go out sooner and nothing urgent is missed. Clinics and recruiters can be served the same way."
+        ],
+        "bullets": [
+          "Agents and automations: lead follow-up, document drafting and reporting, with an approval step your staff control.",
+          "Websites and dashboards: fast, cheap to host and delivered in days."
+        ],
+        "links": []
+      },
+      {
+        "id": "pricing",
+        "h3": "Pricing, running costs and support",
+        "paragraphs": [
+          "Every project has a written, fixed price agreed before any work starts."
+        ],
+        "bullets": [
+          "Enquiry Assistant: from £450 installed, one-off. This covers setup, your templates and tone, and the approval dashboard.",
+          "Agents, automations and websites: a fixed price in a written proposal after a 20-minute call.",
+          "Running costs: if you choose a hosted AI service, its usage is billed by that provider straight to your own account, and the proposal sets out what to expect for your enquiry volume. With an AI model on your own machine, or templates only, there is no usage bill.",
+          "Support: by email, usually answered within one working day. The support terms are written into your proposal."
+        ],
+        "links": []
+      },
+      {
+        "id": "process",
+        "h3": "How a project runs",
+        "paragraphs": [
+          "Day 1 is a 20-minute call to map the work. On Day 3 you get a written proposal with a fixed price and a definition of done. In Week 1 it is installed on your accounts, with your templates and your tone. After that you approve from your phone."
+        ],
+        "bullets": [],
+        "links": []
+      },
+      {
+        "id": "data",
+        "h3": "Data protection: where your tenants' emails go",
+        "paragraphs": [
+          "The assistant is installed on your own computer or server and works with your own mailbox. Enquiries and drafts stay in a small database there. After installation it has no connection back to Everwake, so Everwake does not hold your tenants' data.",
+          "Replies are drafted by an AI model you choose: a hosted service billed to your own account, or a model on your own machine so emails never leave the office."
+        ],
+        "bullets": [],
+        "links": []
+      },
+      {
+        "id": "security",
+        "h3": "Security and reliability",
+        "paragraphs": [
+          "The AI can only draft. Sending goes through your own email after a person approves, so an email that tries to trick it can at worst produce a bad draft that someone rejects.",
+          "If the AI service is unavailable, the assistant drafts from your own templates instead. A draft that invents a price or leaves a blank is replaced by a template, and every enquiry is logged with its status and approval time.",
+          "Inside the studio, every outbound message is drafted by one agent, checked by a second and approved by Pribin. The agents are tested in-house against the OWASP Top 10 for Agentic Applications. This is a self-test, not a third-party audit."
+        ],
+        "bullets": [],
+        "links": []
+      },
+      {
+        "id": "about",
+        "h3": "About Everwake and Pribin K Benny",
+        "paragraphs": [
+          "Everwake is the London studio of Pribin K Benny, an ML/AI engineer with an MSc in Artificial Intelligence and Robotics from the University of Hertfordshire (2025). He has built machine learning and robotics systems since 2022, through three engineering internships in robotics, embedded machine learning and aerospace research. His MSc dissertation detected neurological disorders from walking video.",
+          "He was named a Young Indian Achiever 2025 at the British Parliament for contributions to AI research, and holds Google certifications in machine learning, generative AI and responsible AI. He runs Everwake with 59 AI agents that share one memory, and approves everything they send. He is also open to ML/AI engineering roles in London or remote; his CV is available on request."
+        ],
+        "bullets": [],
+        "links": [
+          {
+            "text": "LinkedIn",
+            "url": "https://www.linkedin.com/in/pribinkbenny"
+          },
+          {
+            "text": "GitHub",
+            "url": "https://github.com/PRIBINKBENNY"
+          }
+        ]
+      },
+      {
+        "id": "robotics",
+        "h3": "Robotics Lab",
+        "paragraphs": [
+          "Software first, hardware when it earns it. The lab works on perception, navigation and control for low-cost robots and tries ideas in simulation before buying parts.",
+          "The code for each project linked below is public on GitHub. The numbers come from simulation, not from a built robot."
+        ],
+        "bullets": [
+          "Robot dog: walking software with leg kinematics, trot, walk and pace gaits, and a browser simulator that runs the same maths.",
+          "Gait evolution: an optimiser written from scratch rediscovered the lateral-sequence walk that animals use. In simulation, the fastest statically stable walk is about 74\u00a0mm/s.",
+          "Telemetry doctor: spots servo, battery and sensor faults in a walking robot's data. In simulation it caught all six fault types with no false alarms, and named the right fault and servo in 48 of 48 held-out runs.",
+          "Vision: real-time object detection served as an API, with tracking, bearing and distance estimates, and a follow-me controller for the robot dog.",
+          "SLAM: a robot with a 2D LiDAR maps an unknown flat while tracking its own position. In simulation it keeps position error to 2.6\u00a0cm on average while wheel odometry drifts 4.3\u00a0m, and it finds itself again within six steps after being moved.",
+          "Path planning: eight planners compared on the same maps. Over 20 random maps, A* finds the same optimal paths as Dijkstra while expanding 3.3 times fewer cells.",
+          "Sensor fusion: an extended Kalman filter that combines a motion sensor, wheel odometry and GPS. In simulation it cuts position error from 2.22\u00a0m with GPS alone to 0.68\u00a0m, and it caught all 300 bad GPS readings.",
+          "Object memory: a home robot that answers \"where did I leave my keys?\", even after someone moves them. In simulation it gives a confidently wrong answer 2.6% of the time, against 14.8% for a simple last-seen memory.",
+          "A 17-DOF humanoid designed in-house, with CAD, an assembly guide and a ROS 2 description in public.",
+          "A 7-DOF arm model for MuJoCo and ROS 2, with a pick-and-place benchmark under way. No results yet."
+        ],
+        "links": [
+          {
+            "text": "Robot dog simulator",
+            "url": "https://pribinkbenny.github.io/05-quadruped/sim/"
+          },
+          {
+            "text": "Robot dog",
+            "url": "https://github.com/PRIBINKBENNY/05-quadruped"
+          },
+          {
+            "text": "Gait evolution",
+            "url": "https://github.com/PRIBINKBENNY/13-gait-evolution"
+          },
+          {
+            "text": "Telemetry doctor",
+            "url": "https://github.com/PRIBINKBENNY/12-telemetry-doctor"
+          },
+          {
+            "text": "Vision",
+            "url": "https://github.com/PRIBINKBENNY/06-vision"
+          },
+          {
+            "text": "SLAM",
+            "url": "https://github.com/PRIBINKBENNY/08-slam"
+          },
+          {
+            "text": "Path planning",
+            "url": "https://github.com/PRIBINKBENNY/09-path-planning"
+          },
+          {
+            "text": "Sensor fusion",
+            "url": "https://github.com/PRIBINKBENNY/10-sensor-fusion"
+          },
+          {
+            "text": "Object memory",
+            "url": "https://github.com/PRIBINKBENNY/11-where-is-it"
+          },
+          {
+            "text": "17-DOF humanoid",
+            "url": "https://github.com/PRIBINKBENNY/17-DOF-Robot"
+          }
+        ]
+      },
+      {
+        "id": "contact",
+        "h3": "Contact",
+        "paragraphs": [
+          "Talk to reception on this page, or email pribinbenny@gmail.com. Pribin usually replies within one working day."
+        ],
+        "bullets": [],
+        "links": []
+      }
+    ]
+  },
+  "faq_heading": "Questions",
+  "faq": [
+    {
+      "q": "What problem does Everwake solve?",
+      "a": "It takes repetitive email and admin off your team. For letting agents, the Enquiry Assistant drafts a reply to every enquiry, flags urgent repairs and books viewings into your calendar. Your staff approve each reply before it goes."
+    },
+    {
+      "q": "How much does the AI Enquiry Assistant cost?",
+      "a": "From £450 installed, one-off. That covers setup, your templates and tone, and the approval dashboard. Automations and websites get a fixed price in a written proposal after a 20-minute call."
+    },
+    {
+      "q": "Are there ongoing fees?",
+      "a": "If you choose a hosted AI service, its usage is billed by that provider straight to your own account, and your proposal sets out what to expect. With a model on your own machine, or templates only, there is no usage bill. Support terms are written into your proposal."
+    },
+    {
+      "q": "Will it send emails without me?",
+      "a": "No. The AI only drafts. Every reply waits for a person to approve it before it goes out through your own email."
+    },
+    {
+      "q": "Where are my tenants' emails stored?",
+      "a": "On your own computer or server, with your own mailbox. After installation the assistant has no connection back to Everwake, so Everwake does not hold your tenants' data."
+    },
+    {
+      "q": "What happens if the AI service goes down?",
+      "a": "The assistant drafts from your own templates instead, so enquiries keep getting replies. Every enquiry is logged with its status and approval time."
+    },
+    {
+      "q": "What support do I get?",
+      "a": "Support by email from the engineer who built your system, usually within one working day. The support terms are written into your proposal."
+    },
+    {
+      "q": "How long does installation take?",
+      "a": "A 20-minute call on Day 1, a fixed-price proposal on Day 3, and installation in Week 1 on your accounts, with your templates and tone."
+    },
+    {
+      "q": "Can it work for clinics or recruiters?",
+      "a": "Yes. The same approach works for any business that answers similar enquiries every day."
+    },
+    {
+      "q": "Is Pribin available for ML/AI roles?",
+      "a": "Yes, in London or remote. His CV is available on request by email."
+    }
+  ],
+  "footer": {
+    "identity_line": "Everwake is the studio of Pribin K Benny, an independent ML/AI engineer in London.",
+    "note": ""
+  },
+  "chat": {
+    "greeting": "Welcome to Everwake. I can explain the services, pricing, how your data is protected and the support you get, or take your details for Pribin. What brings you here today?",
+    "chips": [
+      "What does it cost?",
+      "Where does my data go?",
+      "What support do I get?",
+      "Can you automate my follow-ups?"
+    ],
+    "placeholder": "Ask about services, pricing, data or support",
+    "live_note": "Reception is an Everwake agent running on the studio's own systems. Your details go to Pribin only.",
+    "preview_handoff": "Thank you, {name}. I have written the email for you below. Copy it and send it to pribinbenny@gmail.com; Pribin usually replies within one working day.",
+    "fallback": "Reception is away for a moment. Please email pribinbenny@gmail.com and Pribin will usually reply within one working day.",
+    "offline_note": "Reception answers from the studio's public facts. To reach Pribin, it writes an email for you to send."
+  },
+  "jsonld": {
+    "org_description": "London studio building AI assistants and automations that cut admin for UK letting agents and small businesses, starting with an AI Enquiry Assistant. Client data stays on the client's systems and a person approves everything the AI drafts.",
+    "services": [
+      {
+        "name": "AI Enquiry Assistant for letting agents",
+        "description": "Sorts tenant and landlord enquiries, flags urgent ones, drafts replies in the agency's tone and creates viewing calendar entries; a person approves each reply.",
+        "price_note": "From £450 installed, one-off",
+        "price": "450"
+      },
+      {
+        "name": "AI agents and automations",
+        "description": "Lead follow-up, document drafting and reporting with an approval gate the client's staff control.",
+        "price_note": "Fixed price after a 20-minute call"
+      },
+      {
+        "name": "Websites and dashboards",
+        "description": "Fast websites and dashboards, cheap to host, delivered in days.",
+        "price_note": "Fixed price after a 20-minute call"
+      }
+    ],
+    "person_job_title": "ML/AI engineer",
+    "person_description": "ML/AI engineer in London with an MSc in AI and Robotics from the University of Hertfordshire; founder of Everwake."
+  },
+  "scene_labels": {
+    "hq": "Headquarters",
+    "studio": "Studio",
+    "robotics": "Robotics Lab",
+    "how": "How we work",
+    "reception": "Reception"
+  },
+  "feed": [
+    [
+      "Studio",
+      "drafting a proposal for review"
+    ],
+    [
+      "Review",
+      "a second agent checking an outbound email"
+    ],
+    [
+      "Headquarters",
+      "the morning approval digest"
+    ],
+    [
+      "Robotics Lab",
+      "arm benchmark in progress"
+    ],
+    [
+      "Studio",
+      "tests running before a release"
+    ]
+  ],
+  "facts": [
+    [
+      "(cost|price|pricing|£|how much|fee|quote)",
+      "pricing",
+      "The Enquiry Assistant is from £450 installed, one-off: setup, your templates and tone, and the approval dashboard. If you choose a hosted AI service, its usage is billed straight to your own account; with a model on your own machine there is no usage bill. Automations and websites get a fixed price after a 20-minute call. Which fits your business?"
+    ],
+    [
+      "(support|maintenance contract|help desk|aftercare|ongoing|fees|subscription|monthly)",
+      "support",
+      "Support is by email from the engineer who built your system, usually within one working day, and the support terms are written into your proposal. Any hosted AI usage is billed by the provider to your own account. What would you want it to handle first?"
+    ],
+    [
+      "(down|outage|reliab|fail|break|uptime|offline)",
+      "reliability",
+      "If the AI service is unavailable, the assistant drafts from your own templates instead, so enquiries keep getting replies. Every enquiry is logged with its status and approval time. What would you want it to handle first?"
+    ],
+    [
+      "(about|who are you|who is|background|experience|qualif|founder|team)",
+      "about",
+      "Everwake is the London studio of Pribin K Benny, an ML/AI engineer with an MSc in AI and Robotics from the University of Hertfordshire. He has built machine learning and robotics systems since 2022 and was named a Young Indian Achiever 2025 at the British Parliament. How can we help your business?"
+    ],
+    [
+      "(letting|lettings|estate|landlord|tenant|viewing|enquir)",
+      "enquiry assistant",
+      "For letting agents, the Enquiry Assistant sorts each enquiry, flags urgent ones and drafts the reply in your tone. You approve each one in a tap; nothing goes out without you. From £450 installed. Roughly how many enquiries do you handle a week?"
+    ],
+    [
+      "(where|stor|data|gdpr|privacy|tenants.? emails)",
+      "data",
+      "It is installed on your own computer or server and works with your own mailbox. Enquiries and drafts stay there, and it has no connection back to Everwake. Replies are drafted by a model you choose, which can run on your own machine. What would you want it to handle first?"
+    ],
+    [
+      "(follow[- ]?up|automat|workflow|lead|crm|report|draft)",
+      "automation",
+      "Yes. We build agents for lead follow-up, document drafting and reporting, with an approval gate your staff control. You get a fixed price after a 20-minute call. What would you most like off your desk?"
+    ],
+    [
+      "(website|dashboard|web app|landing|site)",
+      "website",
+      "We build fast websites and dashboards that are cheap to host and delivered in days; this showroom is one. You get a fixed price after a 20-minute call. What would the site need to do?"
+    ],
+    [
+      "(robot|robotic|perception|mujoco|arm|humanoid|simulation|ros|slam|lidar|kalman|gait|quadruped|path planning|sensor fusion|object detection|github)",
+      "robotics",
+      "The Robotics Lab works on perception, navigation and control for low-cost robots, in simulation first. Public on GitHub: software for a robot dog with evolved gaits and a fault doctor, plus SLAM, path planning, sensor fusion, vision and object memory. There is also a 17-DOF humanoid designed in-house, and a 7-DOF arm benchmark under way. Pribin is open to collaborations and consulting. What are you working on?"
+    ],
+    [
+      "(hire|hiring|role|job|position|cv|resume|recruit|vacanc)",
+      "hiring",
+      "Pribin is open to ML/AI engineering roles in London or remote, and sends his CV on request. Which company and role is it for?"
+    ],
+    [
+      "(trust|safe|secure|risk|approval|trick|inject|hack)",
+      "security",
+      "The AI can only draft. Sending needs a person's approval, so an email that tries to trick it can at worst produce a bad draft that you reject. What would you want it to handle first?"
+    ],
+    [
+      "(email|contact|phone|reach|call|speak)",
+      "contact",
+      "You can write to pribinbenny@gmail.com, or leave your details here. Pribin usually replies within one working day. May I take your name?"
+    ]
+  ]
+}
